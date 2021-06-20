@@ -13,10 +13,7 @@ This page will be the central navigation point for the wiki. Return back here if
 
 ### Navigation
 * [Getting Started](GettingStarted)
-* User Interface
-	* Toolbar
-	* Snippet Editor
-		* Toolbar
+* [User Interface](UserInterface)
 * Workspace
 	* Serialization
 * Lua
