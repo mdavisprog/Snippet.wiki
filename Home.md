@@ -14,8 +14,4 @@ This page will be the central navigation point for the wiki. Return back here if
 ### Navigation
 * [Getting Started](GettingStarted)
 * [User Interface](UserInterface)
-* Workspace
-	* Serialization
-* Lua
-	* thread
-		* sleep
+* [Programming](Programming)
