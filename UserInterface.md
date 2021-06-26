@@ -2,6 +2,7 @@
 * [Overview](#Overview)
 * [Toolbar](#Toolbar)
     * [File](#File)
+    * [Settings](#Settings)
 * [Output](#Output)
 * [Snippet Editor](#Snippet-Editor)
     * [Toolbar](#Snippet-Toolbar)
@@ -19,6 +20,9 @@ This overlay contains icons that the developer can interact with to perform vari
 
 ### File
 The File icon allows developers to create, open, or close workspaces, along with exiting the application.
+
+### Settings
+The Settings icon provides the 'About' dialog.
 
 ## Output
 [[Images/UserInterface/Output.png]]
