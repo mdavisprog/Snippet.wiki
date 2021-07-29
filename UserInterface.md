@@ -51,7 +51,9 @@ The toolbar consists of buttons that allow the developer to perform operations r
 
 1. Run - Runs all connected snippets starting from the 'main' snippet.
 2. Run Unit Test - Runs the snippet associated with this window. How the unit test behaves will be covered in later updates.
-3. Stop - Stops execution of the current snippet. This also stops running all snippets if 'Run' was clicked.
+    * The behavior of this button changes during an active debug session. The button will be re-enabled if the program hits a breakpoint. The behavior is then to step to the next line of execution and pause again, going through the program line by line.
+3. Resume - Resumes a paused debug session. This button is disabled until the running program hits a breakpoint.
+4. Stop - Stops execution of the current snippet. This also stops running all snippets if 'Run' was clicked.
 
 ### Text Editor
 [[Images/UserInterface/Snippet_Editor_Text.png]]
@@ -68,6 +70,12 @@ The tabs are then followed by the main text editor. This is similar to what you 
 [[Images/UserInterface/Snippet_Editor_Autocomplete.png]]
 
 This small window is a popup that is displayed when text is entered to provide suggestions on what the desired text may be. This list can be navigated by the mouse or keyboard, and can be selected with a click or the tab key.
+
+#### Breakpoints
+The region to the left of line numbers can be clicked on per line. Doing so will place a breakpoint at that line. This will notify the running program to pause execution on that line and will not continue until requested to 'Step' or 'Resume'.
+
+#### Variable Inspection
+If the running program is paused due to a breakpoint, variables declared before the breakpoint can then be inspected for what value they hold. This is currently done by hovering the mouse over the variable name and a popup will appear with the value. Currently, only basic data types are supported.
 
 ### Status Bar
 [[Images/UserInterface/Snippet_Editor_Status.png]]
