@@ -72,9 +72,13 @@ The tabs are then followed by the main text editor. This is similar to what you 
 This small window is a popup that is displayed when text is entered to provide suggestions on what the desired text may be. This list can be navigated by the mouse or keyboard, and can be selected with a click or the tab key.
 
 #### Breakpoints
+[[Images/UserInterface/Snippet_Editor_Breakpoints.png]]
+
 The region to the left of line numbers can be clicked on per line. Doing so will place a breakpoint at that line. This will notify the running program to pause execution on that line and will not continue until requested to 'Step' or 'Resume'.
 
 #### Variable Inspection
+[[Images/UserInterface/Snippet_Editor_Inspector.png]]
+
 If the running program is paused due to a breakpoint, variables declared before the breakpoint can then be inspected for what value they hold. This is currently done by hovering the mouse over the variable name and a popup will appear with the value. Currently, only basic data types are supported.
 
 ### Status Bar
