@@ -8,7 +8,7 @@ Welcome to the Snippet wiki! This area will act as a manual for how to use Snipp
 		* [Programming](Programming)
 
 ## Overview
-[[Images/Overview.png]]
+[[Images/Overview.gif]]
 
 Snippet is a visual programming language that attempts to utilize the efficiency of text programming combined with a graph of nodes representing the flow of data. Each node represents a "snippet", or a small bit of executable Lua code. These snippets can be connected together to form a chain which can execute each snippet in order. Developers can manage these snippets through a workspace.
 
